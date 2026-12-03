@@ -1,4 +1,4 @@
-const CACHE = "lineup-202612020711";
+const CACHE = "lineup-202612030405";
 const SHELL = ["/morning-lineup/", "/morning-lineup/index.html"];
 
 self.addEventListener("install", function (e) {
